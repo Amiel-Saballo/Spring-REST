@@ -22,8 +22,8 @@ import jakarta.validation.Valid;
 
 @RestController
 @RequestMapping("/api/students")
-//@CrossOrigin(origins = "*")
-@CrossOrigin(origins = "http://127.0.0.1:3000", allowCredentials = "true")
+@CrossOrigin(origins = "*")
+//@CrossOrigin(origins = "http://127.0.0.1:3000", allowCredentials = "true")
 public class StudentRestController {
 
     private StudentService studentService;

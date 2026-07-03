@@ -43,6 +43,7 @@ public class SecurityConfig {
                                 .hasAnyAuthority("USER", "ADMIN").anyRequest()
                                 .authenticated())
                 .httpBasic(Customizer.withDefaults()).build();
+
     }
 
     @Bean
@@ -57,7 +58,7 @@ public class SecurityConfig {
     }
 
     @Bean
-    CorsConfigurationSource corsConfigSource() {
+    CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration config = new CorsConfiguration();
 
         config.setAllowedOrigins(Arrays.asList("http://localhost:3000",
